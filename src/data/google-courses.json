@@ -1,0 +1,61 @@
+[
+  { "id": "ux-foundations", "title": "Foundations of User Experience (UX) Design", "certificate": "UX Design", "hours": 12, "url": "https://www.coursera.org/learn/foundations-user-experience-design", "skills": [] },
+  { "id": "ux-process", "title": "Start the UX Design Process: Empathize, Define, and Ideate", "certificate": "UX Design", "hours": 20, "url": "https://www.coursera.org/learn/start-ux-design-process", "skills": [] },
+  { "id": "ux-figma", "title": "Create High-Fidelity Designs and Prototypes in Figma", "certificate": "UX Design", "hours": 19, "url": "https://www.coursera.org/learn/high-fidelity-designs-prototype", "skills": ["figma", "ui-basics"] },
+  { "id": "ux-wireframes", "title": "Build Wireframes and Low-Fidelity Prototypes", "certificate": "UX Design", "hours": 12, "url": "https://www.coursera.org/learn/wireframes-low-fidelity-prototypes", "skills": ["ui-basics"] },
+  { "id": "ux-research", "title": "Conduct UX Research and Test Early Concepts", "certificate": "UX Design", "hours": 15, "url": "https://www.coursera.org/learn/conduct-ux-research", "skills": [] },
+  { "id": "ux-web", "title": "Build Dynamic User Interfaces (UI) for Websites", "certificate": "UX Design", "hours": 15, "url": "https://www.coursera.org/learn/responsive-web-design-adobe-xd", "skills": ["ui-basics"] },
+
+  { "id": "pm-foundations", "title": "Foundations of Project Management", "certificate": "Project Management", "hours": 13, "url": "https://www.coursera.org/learn/project-management-foundations", "skills": [] },
+  { "id": "pm-initiation", "title": "Project Initiation: Starting a Successful Project", "certificate": "Project Management", "hours": 15, "url": "https://www.coursera.org/learn/project-initiation-google", "skills": [] },
+  { "id": "pm-planning", "title": "Project Planning: Putting It All Together", "certificate": "Project Management", "hours": 23, "url": "https://www.coursera.org/learn/project-planning-google", "skills": ["project-budgeting"] },
+  { "id": "pm-execution", "title": "Project Execution: Running the Project", "certificate": "Project Management", "hours": 25, "url": "https://www.coursera.org/learn/project-execution-google", "skills": [] },
+  { "id": "pm-agile", "title": "Agile Project Management", "certificate": "Project Management", "hours": 20, "url": "https://www.coursera.org/learn/agile-project-management", "skills": [] },
+
+  { "id": "da-foundations", "title": "Foundations: Data, Data, Everywhere", "certificate": "Data Analytics", "hours": 13, "url": "https://www.coursera.org/learn/foundations-data", "skills": [] },
+  { "id": "da-questions", "title": "Ask Questions to Make Data-Driven Decisions", "certificate": "Data Analytics", "hours": 15, "url": "https://www.coursera.org/learn/ask-questions-make-decisions", "skills": [] },
+  { "id": "da-prepare", "title": "Prepare Data for Exploration", "certificate": "Data Analytics", "hours": 19, "url": "https://www.coursera.org/learn/data-preparation", "skills": [] },
+  { "id": "da-clean", "title": "Process Data from Dirty to Clean", "certificate": "Data Analytics", "hours": 16, "url": "https://www.coursera.org/learn/process-data", "skills": ["sql"] },
+  { "id": "da-analyze", "title": "Analyze Data to Answer Questions", "certificate": "Data Analytics", "hours": 25, "url": "https://www.coursera.org/learn/analyze-data", "skills": ["sql"] },
+  { "id": "da-visualize", "title": "Share Data Through the Art of Visualization", "certificate": "Data Analytics", "hours": 19, "url": "https://www.coursera.org/learn/visualize-data", "skills": [] },
+  { "id": "da-python", "title": "Introduction to Data Analysis Using Python", "certificate": "Data Analytics", "hours": 27, "url": "https://www.coursera.org/learn/introduction-to-data-analysis-using-python", "skills": ["python"] },
+
+  { "id": "cy-foundations", "title": "Foundations of Cybersecurity", "certificate": "Cybersecurity", "hours": 10, "url": "https://www.coursera.org/learn/foundations-of-cybersecurity", "skills": [] },
+  { "id": "cy-risks", "title": "Play It Safe: Manage Security Risks", "certificate": "Cybersecurity", "hours": 9, "url": "https://www.coursera.org/learn/manage-security-risks", "skills": [] },
+  { "id": "cy-networks", "title": "Connect and Protect: Networks and Network Security", "certificate": "Cybersecurity", "hours": 12, "url": "https://www.coursera.org/learn/networks-and-network-security", "skills": [] },
+  { "id": "cy-linux-sql", "title": "Tools of the Trade: Linux and SQL", "certificate": "Cybersecurity", "hours": 23, "url": "https://www.coursera.org/learn/linux-and-sql", "skills": ["sql"] },
+  { "id": "cy-threats", "title": "Assets, Threats, and Vulnerabilities", "certificate": "Cybersecurity", "hours": 19, "url": "https://www.coursera.org/learn/assets-threats-and-vulnerabilities", "skills": [] },
+  { "id": "cy-response", "title": "Sound the Alarm: Detection and Response", "certificate": "Cybersecurity", "hours": 17, "url": "https://www.coursera.org/learn/detection-and-response", "skills": [] },
+  { "id": "cy-python", "title": "Automate Cybersecurity Tasks with Python", "certificate": "Cybersecurity", "hours": 25, "url": "https://www.coursera.org/learn/automate-cybersecurity-tasks-with-python", "skills": ["python"] },
+
+  { "id": "dm-foundations", "title": "Foundations of Digital Marketing and E-commerce", "certificate": "Digital Marketing & E-commerce", "hours": 13, "url": "https://www.coursera.org/learn/foundations-of-digital-marketing-and-e-commerce", "skills": [] },
+  { "id": "dm-attract", "title": "Attract and Engage Customers with Digital Marketing", "certificate": "Digital Marketing & E-commerce", "hours": 14, "url": "https://www.coursera.org/learn/attract-and-engage-customers", "skills": [] },
+  { "id": "dm-social", "title": "From Likes to Leads: Interact with Customers Online", "certificate": "Digital Marketing & E-commerce", "hours": 21, "url": "https://www.coursera.org/learn/from-likes-to-leads", "skills": [] },
+  { "id": "dm-email", "title": "Think Outside the Inbox: Email Marketing", "certificate": "Digital Marketing & E-commerce", "hours": 19, "url": "https://www.coursera.org/learn/think-outside-the-inbox", "skills": [] },
+  { "id": "dm-analytics", "title": "Assess for Success: Marketing Analytics and Measurement", "certificate": "Digital Marketing & E-commerce", "hours": 18, "url": "https://www.coursera.org/learn/assess-for-success", "skills": [] },
+  { "id": "dm-store", "title": "Make the Sale: Build, Launch, and Manage E-commerce Stores", "certificate": "Digital Marketing & E-commerce", "hours": 15, "url": "https://www.coursera.org/learn/make-the-sale", "skills": [] },
+  { "id": "dm-loyalty", "title": "Satisfaction Guaranteed: Develop Customer Loyalty Online", "certificate": "Digital Marketing & E-commerce", "hours": 17, "url": "https://www.coursera.org/learn/satisfaction-guaranteed", "skills": [] },
+
+  { "id": "it-support", "title": "Technical Support Fundamentals", "certificate": "IT Support", "hours": 19, "url": "https://www.coursera.org/learn/technical-support-fundamentals", "skills": [] },
+  { "id": "it-networking", "title": "The Bits and Bytes of Computer Networking", "certificate": "IT Support", "hours": 22, "url": "https://www.coursera.org/learn/computer-networking", "skills": [] },
+  { "id": "it-os", "title": "Operating Systems and You: Becoming a Power User", "certificate": "IT Support", "hours": 28, "url": "https://www.coursera.org/learn/os-power-user", "skills": [] },
+  { "id": "it-sysadmin", "title": "System Administration and IT Infrastructure Services", "certificate": "IT Support", "hours": 24, "url": "https://www.coursera.org/learn/system-administration-it-infrastructure-services", "skills": [] },
+  { "id": "it-security", "title": "IT Security: Defense against the digital dark arts", "certificate": "IT Support", "hours": 24, "url": "https://www.coursera.org/learn/it-security", "skills": [] },
+
+  { "id": "py-crash", "title": "Crash Course on Python", "certificate": "IT Automation with Python", "hours": 21, "url": "https://www.coursera.org/learn/python-crash-course", "skills": ["python"] },
+  { "id": "py-os", "title": "Using Python to Interact with the Operating System", "certificate": "IT Automation with Python", "hours": 33, "url": "https://www.coursera.org/learn/python-operating-system", "skills": [] },
+  { "id": "py-git", "title": "Introduction to Git and GitHub", "certificate": "IT Automation with Python", "hours": 20, "url": "https://www.coursera.org/learn/introduction-git-github", "skills": ["git"] },
+  { "id": "py-debug", "title": "Troubleshooting and Debugging Techniques", "certificate": "IT Automation with Python", "hours": 19, "url": "https://www.coursera.org/learn/troubleshooting-debugging-techniques", "skills": [] },
+  { "id": "py-cloud", "title": "Configuration Management and the Cloud", "certificate": "IT Automation with Python", "hours": 18, "url": "https://www.coursera.org/learn/configuration-management-cloud", "skills": ["cloud"] },
+  { "id": "py-automate", "title": "Automating Real-World Tasks with Python", "certificate": "IT Automation with Python", "hours": 18, "url": "https://www.coursera.org/learn/automating-real-world-tasks-python", "skills": ["rest-apis"] },
+
+  { "id": "ad-foundations", "title": "Foundations of Data Science", "certificate": "Advanced Data Analytics", "hours": 20, "url": "https://www.coursera.org/learn/foundations-of-data-science", "skills": [] },
+  { "id": "ad-insights", "title": "Go Beyond the Numbers: Translate Data into Insights", "certificate": "Advanced Data Analytics", "hours": 28, "url": "https://www.coursera.org/learn/go-beyond-the-numbers-translate-data-into-insight", "skills": [] },
+  { "id": "ad-statistics", "title": "The Power of Statistics", "certificate": "Advanced Data Analytics", "hours": 31, "url": "https://www.coursera.org/learn/the-power-of-statistics", "skills": [] },
+  { "id": "ad-regression", "title": "Regression Analysis: Simplify Complex Data Relationships", "certificate": "Advanced Data Analytics", "hours": 28, "url": "https://www.coursera.org/learn/regression-analysis-simplify-complex-data-relationships", "skills": [] },
+  { "id": "ad-ml", "title": "The Nuts and Bolts of Machine Learning", "certificate": "Advanced Data Analytics", "hours": 34, "url": "https://www.coursera.org/learn/the-nuts-and-bolts-of-machine-learning", "skills": [] },
+
+  { "id": "bi-foundations", "title": "Foundations of Business Intelligence", "certificate": "Business Intelligence", "hours": 14, "url": "https://www.coursera.org/learn/foundations-of-business-intelligence", "skills": [] },
+  { "id": "bi-pipelines", "title": "The Path to Insights: Data Models and Pipelines", "certificate": "Business Intelligence", "hours": 17, "url": "https://www.coursera.org/learn/the-path-to-insights-data-models-and-pipelines", "skills": [] },
+  { "id": "bi-dashboards", "title": "Decisions, Decisions: Dashboards and Reports", "certificate": "Business Intelligence", "hours": 20, "url": "https://www.coursera.org/learn/decisions-decisions-dashboards-and-reports", "skills": [] }
+]

@@ -1,0 +1,36 @@
+Sophia Brown
+Junior Software Engineer | Java | Python
+George Town, Pulau Pinang
+
+SUMMARY
+Software developer with 2 years of experience, mainly in Java and Python. Works well in a team and enjoys solving problems. Helped make one software feature 30% more efficient. Wants to build better tools for healthcare management.
+
+EXPERIENCE
+Junior Software Engineer, HealthTech Systems (01/2025 - present)
+- Designed and built a feature with other teams that cut processing time by 30%.
+- Tested and debugged the application, reducing error reports by 20%.
+- Helped resolve issues 40% faster during troubleshooting sessions.
+- Took part in code reviews and wrote documentation.
+
+Software Engineering Intern, Tech Innovations Corp (06/2024 - 12/2024)
+- Helped senior engineers ship new application features.
+- Wrote unit tests that raised code coverage by 25%.
+- Rebuilt a client website front end with JavaScript and CSS.
+- Led a small team that finished a project two weeks early.
+
+VOLUNTEERING
+Volunteer developer, civic tech group (01/2024 - 04/2025)
+- Built an app that helps local communities allocate resources.
+
+SKILLS
+Java, Python, JavaScript, Git, HTML, CSS
+
+TRAINING
+Java Programming Certification, Oracle University, 2023
+AWS Certified Developer, Amazon Web Services, 2024
+
+EDUCATION
+Bachelor of Science in Computer Science (2019 - 2022)
+
+INTERESTS
+Healthcare technology, gaming, travel.

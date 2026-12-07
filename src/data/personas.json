@@ -1,0 +1,4 @@
+[
+  { "id": "se", "label": "Software Engineer", "currentRole": "software-engineer", "openToPivot": false, "targetRole": null, "state": "Pulau Pinang", "hoursPerWeek": 6, "cv": "/demo-cvs/software-engineer.txt" },
+  { "id": "gd", "label": "Graphic Designer", "currentRole": "graphic-designer", "openToPivot": false, "targetRole": "creative-director", "state": "Selangor", "hoursPerWeek": 6, "cv": "/demo-cvs/graphic-designer.txt" }
+]

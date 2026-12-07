@@ -1,0 +1,18 @@
+[
+  { "name": "Johor", "neighbours": ["Melaka", "Negeri Sembilan", "Pahang"] },
+  { "name": "Kedah", "neighbours": ["Perlis", "Pulau Pinang", "Perak"] },
+  { "name": "Kelantan", "neighbours": ["Terengganu", "Pahang", "Perak"] },
+  { "name": "Melaka", "neighbours": ["Negeri Sembilan", "Johor"] },
+  { "name": "Negeri Sembilan", "neighbours": ["Selangor", "Melaka", "Johor", "Pahang"] },
+  { "name": "Pahang", "neighbours": ["Kelantan", "Terengganu", "Perak", "Selangor", "Negeri Sembilan", "Johor"] },
+  { "name": "Perak", "neighbours": ["Kedah", "Pulau Pinang", "Kelantan", "Pahang", "Selangor"] },
+  { "name": "Perlis", "neighbours": ["Kedah"] },
+  { "name": "Pulau Pinang", "neighbours": ["Kedah", "Perak"] },
+  { "name": "Sabah", "neighbours": ["Sarawak", "W.P. Labuan"] },
+  { "name": "Sarawak", "neighbours": ["Sabah", "W.P. Labuan"] },
+  { "name": "Selangor", "neighbours": ["W.P. Kuala Lumpur", "W.P. Putrajaya", "Perak", "Pahang", "Negeri Sembilan"] },
+  { "name": "Terengganu", "neighbours": ["Kelantan", "Pahang"] },
+  { "name": "W.P. Kuala Lumpur", "neighbours": ["Selangor", "W.P. Putrajaya"] },
+  { "name": "W.P. Labuan", "neighbours": ["Sabah", "Sarawak"] },
+  { "name": "W.P. Putrajaya", "neighbours": ["Selangor", "W.P. Kuala Lumpur"] }
+]

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+.vercel/
+.claude/
+
+# Pitch material and personal files stay off GitHub
+pitch/
+PLAN.md
+wewerw.pdf

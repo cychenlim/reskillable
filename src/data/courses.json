@@ -1,0 +1,186 @@
+[
+  {
+    "id": "msl-cloud-concepts", "title": "Introduction to Cloud Infrastructure: Describe cloud concepts", "provider": "Microsoft Learn", "verified": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+    "modules": [
+      { "id": "msl-cc-1", "title": "Describe cloud computing", "skills": ["cloud"], "hours": 1, "hoursEstimated": true, "level": 1, "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" },
+      { "id": "msl-cc-2", "title": "Describe the benefits of using cloud services", "skills": ["cloud"], "hours": 1, "hoursEstimated": true, "level": 1, "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" },
+      { "id": "msl-cc-3", "title": "Describe cloud service types", "skills": ["cloud"], "hours": 1, "hoursEstimated": true, "level": 1, "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/" }
+    ]
+  },
+  {
+    "id": "msl-azure-arch", "title": "Introduction to Cloud Infrastructure: Describe Azure architecture and services", "provider": "Microsoft Learn", "verified": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/",
+    "modules": [
+      { "id": "msl-az-1", "title": "Describe the core architectural components of Azure", "skills": ["cloud"], "hours": 2, "hoursEstimated": true, "level": 1, "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/" },
+      { "id": "msl-az-2", "title": "Describe Azure compute services", "skills": ["cloud"], "hours": 2, "hoursEstimated": true, "level": 1, "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/" },
+      { "id": "msl-az-3", "title": "Describe Azure storage services", "skills": ["cloud"], "hours": 1, "hoursEstimated": true, "level": 2, "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/" }
+    ]
+  },
+  {
+    "id": "gcp-gke", "title": "Getting Started with Google Kubernetes Engine", "provider": "Coursera · Google Cloud", "verified": true,
+    "url": "https://www.coursera.org/learn/google-kubernetes-engine",
+    "modules": [
+      { "id": "gke-2", "title": "Introduction to Google Cloud", "skills": ["cloud"], "hours": 2, "level": 1 },
+      { "id": "gke-3", "title": "Introduction to Containers and Kubernetes", "skills": ["containers"], "hours": 1, "level": 1 },
+      { "id": "gke-4", "title": "Kubernetes Architecture", "skills": ["containers"], "hours": 1, "level": 2 },
+      { "id": "gke-5", "title": "Kubernetes Operations", "skills": ["containers"], "hours": 1, "level": 2 }
+    ]
+  },
+  {
+    "id": "fcc-k8s", "title": "The Kubernetes Handbook", "provider": "freeCodeCamp", "verified": true, "free": true,
+    "url": "https://www.freecodecamp.org/news/the-kubernetes-handbook/",
+    "modules": [
+      { "id": "fcc-k8s-1", "title": "The Kubernetes Handbook – Learn Kubernetes for Beginners (article)", "skills": ["containers"], "hours": 5, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "msl-genai", "title": "Develop generative AI apps in Azure", "provider": "Microsoft Learn", "verified": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/",
+    "modules": [
+      { "id": "msl-ai-1", "title": "Plan and prepare to develop AI solutions on Azure", "skills": ["ai-integration"], "hours": 1, "hoursEstimated": true, "level": 2, "url": "https://learn.microsoft.com/en-us/training/modules/prepare-azure-ai-development/" },
+      { "id": "msl-ai-3", "title": "Develop a generative AI chat app with Microsoft Foundry", "skills": ["ai-integration"], "hours": 2, "hoursEstimated": true, "level": 2, "url": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/" },
+      { "id": "msl-ai-4", "title": "Develop generative AI apps that use tools", "skills": ["ai-integration"], "hours": 2, "hoursEstimated": true, "level": 2, "url": "https://learn.microsoft.com/en-us/training/modules/use-generative-ai-tools/" },
+      { "id": "msl-ai-6", "title": "Implement a responsible generative AI solution in Microsoft Foundry", "skills": ["ai-integration"], "hours": 1, "hoursEstimated": true, "level": 3, "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-studio/" }
+    ]
+  },
+  {
+    "id": "dlai-systems", "title": "Building Systems with the ChatGPT API", "provider": "Coursera · DeepLearning.AI", "verified": true,
+    "url": "https://www.coursera.org/learn/building-systems-with-the-chatgpt-api-project",
+    "modules": [
+      { "id": "dlai-1", "title": "Building Systems with the ChatGPT API (short project)", "skills": ["ai-integration"], "hours": 1, "level": 1 }
+    ]
+  },
+  {
+    "id": "ua-arch", "title": "Software Design and Architecture Specialization", "provider": "Coursera · University of Alberta", "verified": true,
+    "url": "https://www.coursera.org/specializations/software-design-architecture",
+    "modules": [
+      { "id": "ua-1", "title": "Object-Oriented Design", "skills": ["javascript"], "hours": 17, "level": 1, "url": "https://www.coursera.org/learn/object-oriented-design" },
+      { "id": "ua-2", "title": "Design Patterns", "skills": ["javascript"], "hours": 15, "level": 2, "url": "https://www.coursera.org/learn/design-patterns" },
+      { "id": "ua-3", "title": "Software Architecture", "skills": ["system-design"], "hours": 10, "level": 2, "url": "https://www.coursera.org/learn/software-architecture" },
+      { "id": "ua-4", "title": "Service-Oriented Architecture", "skills": ["system-design", "rest-apis"], "hours": 10, "level": 3, "url": "https://www.coursera.org/learn/service-oriented-architecture" }
+    ]
+  },
+  {
+    "id": "fcc-sysdesign", "title": "Software System Design for Beginners", "provider": "freeCodeCamp", "verified": true, "free": true,
+    "url": "https://www.freecodecamp.org/news/software-system-design-for-beginners/",
+    "modules": [
+      { "id": "fcc-sd-1", "title": "Software System Design for Beginners", "skills": ["system-design"], "hours": 3, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "msl-owasp", "title": "Guide to Secure .NET Development with OWASP Top 10", "provider": "Microsoft Learn", "verified": true,
+    "url": "https://learn.microsoft.com/en-us/training/modules/owasp-top-10-for-dotnet-developers/",
+    "modules": [
+      { "id": "msl-ow-1", "title": "Guide to Secure .NET Development with OWASP Top 10", "skills": ["app-security"], "hours": 1, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "ucd-secure", "title": "Secure Coding Practices Specialization", "provider": "Coursera · UC Davis", "verified": true,
+    "url": "https://www.coursera.org/specializations/secure-coding-practices",
+    "modules": [
+      { "id": "ucd-1", "title": "Principles of Secure Coding", "skills": ["app-security"], "hours": 16, "level": 1, "url": "https://www.coursera.org/learn/secure-coding-principles" },
+      { "id": "ucd-2", "title": "Identifying Security Vulnerabilities", "skills": ["app-security"], "hours": 13, "level": 2, "url": "https://www.coursera.org/learn/identifying-security-vulnerabilities" },
+      { "id": "ucd-3", "title": "Identifying Security Vulnerabilities in C/C++ Programming", "skills": ["app-security"], "hours": 23, "level": 3, "url": "https://www.coursera.org/learn/identifying-security-vulnerabilities-c-programming" }
+    ]
+  },
+  {
+    "id": "um-teams", "title": "Leading Teams", "provider": "Coursera · University of Michigan", "verified": true,
+    "url": "https://www.coursera.org/learn/leading-teams",
+    "modules": [
+      { "id": "um-1", "title": "Designing Your Team for Excellence", "skills": ["team-leadership", "tech-leadership"], "hours": 3, "level": 1 },
+      { "id": "um-2", "title": "Structuring Your Team for Excellence", "skills": ["team-leadership"], "hours": 3, "level": 2 },
+      { "id": "um-3", "title": "Managing Team Dynamics", "skills": ["team-leadership", "tech-leadership"], "hours": 1, "level": 1 },
+      { "id": "um-4", "title": "Creating Sustainable Team Performance and Learning", "skills": ["team-leadership"], "hours": 4, "level": 2 }
+    ]
+  },
+  {
+    "id": "figma-beginners", "title": "Figma Design for beginners", "provider": "Figma Learn", "verified": true, "free": true,
+    "url": "https://help.figma.com/hc/en-us/articles/30848209492887",
+    "modules": [
+      { "id": "figma-1", "title": "Figma Design for beginners (full short course)", "skills": ["figma"], "hours": 3, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "google-ux", "title": "Google UX Design Professional Certificate", "provider": "Coursera · Google", "verified": true,
+    "url": "https://www.coursera.org/specializations/google-ux-design",
+    "modules": [
+      { "id": "gux-1", "title": "Foundations of User Experience (UX) Design", "skills": ["ui-basics"], "hours": 12, "level": 1, "url": "https://www.coursera.org/learn/foundations-user-experience-design" },
+      { "id": "gux-2", "title": "Start the UX Design Process: Empathize, Define, and Ideate", "skills": ["ux-research"], "hours": 20, "level": 2, "url": "https://www.coursera.org/learn/start-ux-design-process" },
+      { "id": "gux-3", "title": "Build Wireframes and Low-Fidelity Prototypes", "skills": ["ui-basics", "figma"], "hours": 12, "level": 1, "url": "https://www.coursera.org/learn/wireframes-low-fidelity-prototypes" },
+      { "id": "gux-4", "title": "Conduct UX Research and Test Early Concepts", "skills": ["ux-research"], "hours": 15, "level": 2, "url": "https://www.coursera.org/learn/conduct-ux-research" },
+      { "id": "gux-5", "title": "Create High-Fidelity Designs and Prototypes in Figma", "skills": ["figma", "ui-basics"], "hours": 19, "level": 2, "url": "https://www.coursera.org/learn/high-fidelity-designs-prototype" }
+    ]
+  },
+  {
+    "id": "edu-motion", "title": "Master Motion Graphics in After Effects: Create & Animate", "provider": "Coursera · EDUCBA", "verified": false,
+    "url": "https://www.coursera.org/learn/master-motion-graphics-after-effects-create-animate",
+    "modules": [
+      { "id": "edu-mo-1", "title": "Module 1: vector shapes and basic animation", "skills": ["motion-design"], "hours": 2.5, "hoursEstimated": true, "level": 1 },
+      { "id": "edu-mo-2", "title": "Module 2: lower thirds and animated text", "skills": ["motion-design"], "hours": 2.5, "hoursEstimated": true, "level": 2 }
+    ]
+  },
+  {
+    "id": "nonscary-ae", "title": "Learn Non-Scary Adobe After Effects: Masking & Motion Basics", "provider": "Coursera", "verified": false,
+    "url": "https://www.coursera.org/learn/learn-non-scary-adobe-after-effects-masking--motion-basics",
+    "modules": [
+      { "id": "ns-1", "title": "Course: masking and motion basics", "skills": ["motion-design"], "hours": 6, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "adobe-genai", "title": "Generative AI for Designers", "provider": "Coursera · Adobe", "verified": true,
+    "url": "https://www.coursera.org/learn/generative-ai-for-designers",
+    "modules": [
+      { "id": "adg-full", "title": "Full course: Generative AI for Designers (all 3 modules)", "skills": ["ai-image-tools"], "hours": 5, "hoursEstimated": true, "level": 1 }
+    ]
+  },
+  {
+    "id": "cub-ads", "title": "Designing Breakthrough Advertisements and Commercials", "provider": "Coursera · University of Colorado Boulder", "verified": true,
+    "url": "https://www.coursera.org/specializations/breakthrough-advertisements-commercials",
+    "modules": [
+      { "id": "cub-1", "title": "Designing Breakthrough Advertisements: Basics to Begin", "skills": ["art-direction"], "hours": 25, "level": 1, "url": "https://www.coursera.org/learn/designing-breakthrough-advertisements-basics-to-begin" },
+      { "id": "cub-2", "title": "Designing Breakthrough Static Advertisements", "skills": ["art-direction", "layout"], "hours": 28, "level": 2, "url": "https://www.coursera.org/learn/breakthrough-static-advertisements" },
+      { "id": "cub-3", "title": "Designing Breakthrough Timed Commercials", "skills": ["art-direction"], "hours": 27, "level": 3, "url": "https://www.coursera.org/learn/breakthrough-timed-commercials" }
+    ]
+  },
+  {
+    "id": "calarts-gd", "title": "Graphic Design Specialization", "provider": "Coursera · CalArts", "verified": true,
+    "url": "https://www.coursera.org/specializations/graphic-design",
+    "modules": [
+      { "id": "cal-1", "title": "Fundamentals of Graphic Design", "skills": ["layout"], "hours": 8, "level": 1, "url": "https://www.coursera.org/learn/fundamentals-of-graphic-design" },
+      { "id": "cal-2", "title": "Introduction to Typography", "skills": ["typography"], "hours": 24, "level": 1, "url": "https://www.coursera.org/learn/typography" },
+      { "id": "cal-3", "title": "Introduction to Imagemaking", "skills": ["layout", "adobe-suite"], "hours": 19, "level": 1, "url": "https://www.coursera.org/learn/image-making" },
+      { "id": "cal-5", "title": "Brand New Brand", "skills": ["brand-identity", "creative-strategy"], "hours": 19, "level": 2, "url": "https://www.coursera.org/learn/brand-new-brand" }
+    ]
+  },
+  {
+    "id": "content-strategy", "title": "Content Strategy and Creation", "provider": "Coursera", "verified": true,
+    "url": "https://www.coursera.org/learn/content-strategy-and-creation",
+    "modules": [
+      { "id": "cs-1", "title": "Craft Canva Tiles", "skills": ["layout"], "hours": 1, "level": 1 },
+      { "id": "cs-4", "title": "Align Brand Goals", "skills": ["creative-strategy"], "hours": 1, "level": 1 },
+      { "id": "cs-7", "title": "Strengthen Brand Equity", "skills": ["brand-identity"], "hours": 1, "level": 1 },
+      { "id": "cs-9", "title": "Write Impactful Briefs", "skills": ["creative-strategy"], "hours": 2, "level": 1 },
+      { "id": "cs-10", "title": "Quarterly Content Strategy Playbook", "skills": ["creative-strategy"], "hours": 3, "level": 2 }
+    ]
+  },
+  {
+    "id": "cub-present", "title": "Successful Presentation", "provider": "Coursera · University of Colorado Boulder", "verified": true,
+    "url": "https://www.coursera.org/learn/presentation-skills",
+    "modules": [
+      { "id": "pres-1", "title": "Getting Started with Public Speaking", "skills": ["public-speaking"], "hours": 5, "level": 1 },
+      { "id": "pres-2", "title": "A Formula For Successful Presentation", "skills": ["client-pitching"], "hours": 4, "level": 1 },
+      { "id": "pres-3", "title": "Practicing Your Self", "skills": ["client-pitching"], "hours": 5, "level": 2 },
+      { "id": "pres-4", "title": "Engaging with the World", "skills": ["client-pitching"], "hours": 6, "level": 2 }
+    ]
+  },
+  {
+    "id": "uci-pm", "title": "Project Management Principles and Practices Specialization", "provider": "Coursera · UC Irvine", "verified": true,
+    "url": "https://www.coursera.org/specializations/project-management",
+    "modules": [
+      { "id": "pm-1", "title": "Initiating and Planning Projects", "skills": ["project-budgeting"], "hours": 5, "level": 1, "url": "https://www.coursera.org/learn/project-planning" },
+      { "id": "pm-2", "title": "Budgeting and Scheduling Projects", "skills": ["project-budgeting"], "hours": 5, "level": 1, "url": "https://www.coursera.org/learn/schedule-projects" },
+      { "id": "pm-3", "title": "Managing Project Risks and Changes", "skills": ["risk-management"], "hours": 5, "level": 2, "url": "https://www.coursera.org/learn/project-risk-management" }
+    ]
+  }
+]

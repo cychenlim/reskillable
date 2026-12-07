@@ -1,0 +1,70 @@
+[
+  {
+    "id": "software-engineer",
+    "title": "Software Engineer",
+    "aliases": ["software engineer", "software developer", "developer", "programmer", "swe"],
+    "implies": ["git", "javascript", "rest-apis"],
+    "upskill": [
+      { "skill": "javascript", "priority": "core", "weight": 3, "reason": "Still the base of most web work" },
+      { "skill": "git", "priority": "important", "weight": 2, "reason": "Expected on every team" },
+      { "skill": "rest-apis", "priority": "important", "weight": 2, "reason": "How services talk to each other" },
+      { "skill": "cloud", "priority": "core", "weight": 3, "reason": "Most teams now deploy to the cloud" },
+      { "skill": "ai-integration", "priority": "core", "weight": 3, "reason": "Adding LLM features is becoming a common ask" },
+      { "skill": "system-design", "priority": "important", "weight": 2, "reason": "Needed to move to senior level" },
+      { "skill": "containers", "priority": "important", "weight": 2, "reason": "Containers are a standard way to ship software" },
+      { "skill": "app-security", "priority": "nice", "weight": 1, "reason": "Developers are expected to catch security issues early" }
+    ],
+    "required": [
+      { "skill": "javascript", "priority": "core", "weight": 3 },
+      { "skill": "git", "priority": "core", "weight": 3 },
+      { "skill": "rest-apis", "priority": "important", "weight": 2 },
+      { "skill": "sql", "priority": "important", "weight": 2 },
+      { "skill": "cloud", "priority": "nice", "weight": 1 }
+    ],
+    "bonus": [{ "skill": "tech-leadership", "reason": "Opens the path to Tech Lead" }],
+    "pivots": []
+  },
+  {
+    "id": "graphic-designer",
+    "title": "Graphic Designer",
+    "aliases": ["graphic designer", "graphic artist", "visual designer"],
+    "implies": ["adobe-suite", "typography", "layout", "brand-identity"],
+    "upskill": [
+      { "skill": "adobe-suite", "priority": "core", "weight": 3, "reason": "Your everyday toolkit" },
+      { "skill": "layout", "priority": "important", "weight": 2, "reason": "The base of all design work" },
+      { "skill": "figma", "priority": "core", "weight": 3, "reason": "Widely used for team design work" },
+      { "skill": "motion-design", "priority": "important", "weight": 2, "reason": "Social content leans heavily on video" },
+      { "skill": "ai-image-tools", "priority": "important", "weight": 2, "reason": "Speeds up concepting and mock-ups" },
+      { "skill": "ui-basics", "priority": "nice", "weight": 1, "reason": "Lets you take on digital product work" }
+    ],
+    "required": [
+      { "skill": "adobe-suite", "priority": "core", "weight": 3 },
+      { "skill": "typography", "priority": "core", "weight": 3 },
+      { "skill": "layout", "priority": "core", "weight": 3 },
+      { "skill": "brand-identity", "priority": "important", "weight": 2 }
+    ],
+    "bonus": [{ "skill": "creative-strategy", "reason": "The first step towards leading creative work" }],
+    "pivots": ["creative-director"]
+  },
+  {
+    "id": "creative-director",
+    "title": "Creative Director",
+    "aliases": ["creative director", "head of creative"],
+    "implies": ["brand-identity", "art-direction", "creative-strategy", "team-leadership"],
+    "upskill": [
+      { "skill": "ai-image-tools", "priority": "core", "weight": 3, "reason": "Directors now brief and review AI-assisted work" },
+      { "skill": "creative-strategy", "priority": "core", "weight": 3, "reason": "Your core responsibility" }
+    ],
+    "required": [
+      { "skill": "brand-identity", "priority": "core", "weight": 3, "reason": "You own how the brand looks and sounds" },
+      { "skill": "art-direction", "priority": "core", "weight": 3, "reason": "Directing other people's visual work" },
+      { "skill": "creative-strategy", "priority": "core", "weight": 3, "reason": "Turning business goals into creative direction" },
+      { "skill": "team-leadership", "priority": "important", "weight": 2, "reason": "You manage designers and writers" },
+      { "skill": "client-pitching", "priority": "important", "weight": 2, "reason": "Ideas have to be sold to clients" },
+      { "skill": "project-budgeting", "priority": "nice", "weight": 1, "reason": "Campaigns need to stay on budget" },
+      { "skill": "typography", "priority": "nice", "weight": 1, "reason": "You still judge the craft" }
+    ],
+    "bonus": [{ "skill": "ai-image-tools", "reason": "Directors now brief and review AI-assisted work" }],
+    "pivots": []
+  }
+]
